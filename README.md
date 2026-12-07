@@ -81,4 +81,8 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ros2 topic pub --once /arm/forward/commands std_msgs/msg/Float64MultiArray "{data: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}"
 ```
 
+### Aplicacion
+
+Despues de armado el robot, y teniendo en cuenta que ya todas las funcionalidades del robot funcionaban, era momento de darle una aplicacion al robot en algunas de las aplicaciones que hemos revisado, en este caso la aplicacion que se realizo fue la de un pick and place, esta aplicacion se hizo para simular una aplicacion de logistica, es decir que llevamos un paquete de una estacion a otra de tal forma de que este paquete pueda ser llevado de una estacion a otra para poder ser llevado a donde se necesite.
+
 
