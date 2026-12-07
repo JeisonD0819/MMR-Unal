@@ -1,0 +1,98 @@
+                                                                                
+ADS NASTRAN VERSION 19.1.0.27   19:10  09/05/26                                 
+                                                                                
+MAXIMUM TET ELEMENT ASPECT RATIO            =  78.11 ON ELEMENT 14125           
+MAXIMUM QUAD ELEMENT ASPECT RATIO            =   3.01 ON ELEMENT 19991          
+MAXIMUM TRI ELEMENT ASPECT RATIO            =   7.52 ON ELEMENT 14684           
+MAXIMUM QUAD ELEMENT TAPER RATIO             =   0.83 ON ELEMENT 14854          
+                                                                                
+MAXIMUM QUAD ELEMENT WARPING ANGLE        =   0.17 DEGREES ON ELEMENT 14817     
+MAXIMUM TET ELEMENT FACE SKEW ANGLE      =  88.60 DEGREES ON ELEMENT 14157      
+MAXIMUM QUAD ELEMENT SKEW ANGLE           =  57.23 DEGREES ON ELEMENT 15116     
+MAXIMUM TRI ELEMENT SKEW ANGLE           =  73.69 DEGREES ON ELEMENT 14696      
+                                                                                
+TOTAL MASS = 2.268092E-03                                                       
+                                                                                
+MAXIMUM STIFFNESS MATRIX DIAGONAL =  7.0134E+10  AT GRID 22823 COMPONENT 3      
+MINIMUM STIFFNESS MATRIX DIAGONAL =  0.0000E+00  AT GRID 64713 COMPONENT 6      
+                                                                                
+MAXIMUM SINGLE POINT CONSTRAINT FORCE MAGNITUDE  =  6.021040E-01  AT GRID 49624 
+MAXIMUM SINGLE POINT CONSTRAINT MOMENT MAGNITUDE =  0.000000E+00  AT GRID 72185 
+                                                                                
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.974953E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973998E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973369E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.974127E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973973E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973628E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973637E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973646E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973646E-01  AT GRID 28841                   
+MAXIMUM DISPLACEMENT MAGNITUDE =  1.973646E-01  AT GRID 28841                   
+MAXIMUM ROTATION MAGNITUDE     =  2.982928E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981651E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.980876E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.982030E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981854E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981255E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981271E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981281E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981281E-03  AT GRID 28745                   
+MAXIMUM ROTATION MAGNITUDE     =  2.981281E-03  AT GRID 28745                   
+                                                                                
+EPSILON       =  9.843032E-08                                                   
+TOPTTDMAXEPSILON = 5.000000E-01                                                 
+STRAIN ENERGY =  2.073812E-01                                                   
+                                                                                
+MAXIMUM BAR ELEMENT TOTAL STRESS     =  4.025898E-01  AT ELEMENT 40350          
+MAXIMUM BAR ELEMENT VON MISES STRESS =  1.027325E+00  AT ELEMENT 40325          
+MINIMUM BAR ELEMENT TOTAL STRESS     = -4.060308E-01  AT ELEMENT 40350          
+                                                                                
+MAXIMUM BEAM ELEMENT TOTAL STRESS     =  6.563869E-01  AT ELEMENT 40344         
+MAXIMUM BEAM ELEMENT VON MISES STRESS =  1.027325E+00  AT ELEMENT 40270         
+MINIMUM BEAM ELEMENT TOTAL STRESS     = -7.696561E-01  AT ELEMENT 40344         
+                                                                                
+MAXIMUM QUAD ELEMENT PRINCIPAL STRESS =  9.402390E-01  AT ELEMENT 15651         
+MAXIMUM QUAD ELEMENT SHEAR STRESS     =  3.245067E-01  AT ELEMENT 15454         
+MAXIMUM QUAD ELEMENT VON MISES STRESS =  8.334199E-01  AT ELEMENT 15454         
+MINIMUM QUAD ELEMENT PRINCIPAL STRESS = -9.465338E-01  AT ELEMENT 15651         
+                                                                                
+MAXIMUM TRI ELEMENT PRINCIPAL STRESS =  8.956620E-01  AT ELEMENT 15427          
+MAXIMUM TRI ELEMENT SHEAR STRESS     =  3.188201E-01  AT ELEMENT 15427          
+MAXIMUM TRI ELEMENT VON MISES STRESS =  7.868410E-01  AT ELEMENT 15427          
+MINIMUM TRI ELEMENT PRINCIPAL STRESS = -8.966124E-01  AT ELEMENT 15427          
+                                                                                
+MAXIMUM TET ELEMENT PRINCIPAL STRESS =  1.359579E+00  AT ELEMENT 36097          
+MAXIMUM TET ELEMENT SHEAR STRESS     =  8.986735E-01  AT ELEMENT 36097          
+MAXIMUM TET ELEMENT VON MISES STRESS =  1.644475E+00  AT ELEMENT 36097          
+MINIMUM TET ELEMENT PRINCIPAL STRESS = -2.572392E+00  AT ELEMENT 36136          
+                                                                                
+SHELL ELEMENT RELATIVE STRESS ERROR =           NaN                             
+SOLID ELEMENT RELATIVE STRESS ERROR =  1.671403E-01                             
+                                                                                
+MAXIMUM SHELL ELEMENT NORMALIZED STRESS ERROR =  0.000000E+00  AT GRID 1        
+MINIMUM SHELL ELEMENT NORMALIZED STRESS ERROR =  0.000000E+00  AT GRID 1        
+                                                                                
+MAXIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  1.671403E-01  AT GRID 64709    
+MINIMUM SOLID ELEMENT NORMALIZED STRESS ERROR =  0.000000E+00  AT GRID 15383    
+                                                                                
+TOTAL CPU TIME = 352.08 SECONDS                                                 
+WALLCLOCK TIME = 335.80 SECONDS                                                 
