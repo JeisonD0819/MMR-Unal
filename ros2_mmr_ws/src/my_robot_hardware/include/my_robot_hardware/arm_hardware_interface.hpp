@@ -31,6 +31,7 @@ private:
     int joint2_motor_id;
     int joint3_motor_id;
     int joint4_motor_id;
+    int joint5_motor_id;
 
     std::string port_;
 

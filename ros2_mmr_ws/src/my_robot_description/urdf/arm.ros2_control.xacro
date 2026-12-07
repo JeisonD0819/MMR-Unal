@@ -10,6 +10,7 @@
             <param name="joint2_motor_id">2</param>
             <param name="joint3_motor_id">3</param>
             <param name="joint4_motor_id">4</param>
+	    <param name="joint5_motor_id">5</param>
             <param name="dynamixel_port">/dev/ttyUSB0</param>
         </hardware>
         <joint name="arm_joint1">
@@ -28,6 +29,10 @@
             <command_interface name="position"/>
             <state_interface name="position"/>
         </joint>
+	<joint name="arm_joint5">
+	    <command_interface name="position"/>
+	    <state_interface name="position"/>
+	</joint>
     </ros2_control>
     
 </robot>

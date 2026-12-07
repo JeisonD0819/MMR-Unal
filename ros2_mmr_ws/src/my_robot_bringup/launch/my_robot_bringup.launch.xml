@@ -1,11 +1,11 @@
 <launch>
-    
+
     <let name="urdf_path" value="$(find-pkg-share my_robot_description)/urdf/my_robot.urdf.xacro"/>
 
-
     <node pkg="robot_state_publisher" exec="robot_state_publisher">
-        <param name="robot_description" value="$(command 'xacro $(var urdf_path)')" />
+        <param name="robot_description" value="$(command 'xacro $(find-pkg-share my_robot_description)/urdf/my_robot.urdf.xacro')" type="str"/>
     </node>
+
 
     <node pkg="controller_manager" exec="ros2_control_node">
         <param from="$(find-pkg-share my_robot_bringup)/config/my_robot_controllers.yaml"/>

@@ -71,7 +71,14 @@ Cabe aclarar que se borran las carpetas de CAD, fotos. Porque estas no van a ser
 
 ### Software de aplicación
 ```bash
-cd software
-# instalación de dependencias y ejecución
+ros2 launch create_bringup create_2.launch 
+ros2 launch my_robot_bringup my_robot_bringup.launch.xml 
 ```
+Estos dos comandos son para iniciar la plataforma movil y el brazo robotico. Despues de esto se puede jugar para mover la plataforma movil con el nodo de teleop key para mandar mensajes a /cmd_vel, y para mover el manipulador, se puede usar el topico /arm/forward/commands
+
+```bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard 
+ros2 topic pub --once /arm/forward/commands std_msgs/msg/Float64MultiArray "{data: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}"
+```
+
 
