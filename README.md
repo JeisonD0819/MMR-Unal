@@ -45,14 +45,13 @@ flowchart LR
 | Brazo robótico | Interbotix PincherX100 | 1 | Manipulador |
 | Computador embebido | Raspberry Pi 5 | 1 | Procesamiento y cinemática inversa |
 | Cámara | Intel RealSense D435 | 1 | Imagen RGB y profundidad |
-| LiDAR | RPLidar | 1 | Escaneo 2D |
+| LiDAR | RPLidarC1 SLAMTEC | 1 | Escaneo 2D |
 | IMU | BNO085 | 1 | Orientación del robot |
-| Convertidor | Step-down 5 V / 3 A | 1 | Alimentación de la Raspberry Pi 5 |
+| Convertidor | Buck-USBC-5A  | 1 | Alimentación de la Raspberry Pi 5 |
 | Batería | LiPo 4S | 1 | Alimentación del cómputo |
 | Batería | Ni-MH 14.4 V | 1 | Alimentación de la base móvil |
 | Batería | LiPo 3S | 1 | Alimentación del brazo |
 
-> TODO: completar el modelo exacto del RPLidar, la capacidad de las baterías y los elementos de fijación.
 
 ### Montaje mecánico
 - Modelos 3D / carcasa (STL, STEP): `cad`
@@ -77,7 +76,6 @@ Para el montaje mecánico de toda la estructura, hay que recalcar que se hiciero
 | IMU | BNO08x (I2C) — TODO: librería o driver usado | Orientación del robot |
 | Visualización | RViz2 | Depuración y monitoreo |
 
-> TODO: verificar que el controlador del brazo sea `forward_command_controller` y agregar las versiones de las librerías principales.
 
 ### Comunicación entre componentes
 
@@ -89,7 +87,7 @@ Para el montaje mecánico de toda la estructura, hay que recalcar que se hiciero
 | Intel D435 | USB 3.0 | — | — |
 | RPLidar | USB-serial | /dev/ttyUSB2 | 115200 baud |
 
-> TODO: confirmar que puertos, dirección I2C y velocidades coincidan con la configuración real.
+
 
 ### Nodos y tópicos
 
@@ -98,7 +96,7 @@ Para el montaje mecánico de toda la estructura, hay que recalcar que se hiciero
 | /cmd_vel | geometry_msgs/msg/Twist | Comandos de velocidad para la base móvil |
 | /arm/forward/commands | std_msgs/msg/Float64MultiArray | Comandos de posición para las articulaciones del brazo |
 
-> TODO: agregar los tópicos de la cámara, el LiDAR y la IMU.
+
 
 ## Instalación y puesta en marcha
 
@@ -107,8 +105,9 @@ Para el montaje mecánico de toda la estructura, hay que recalcar que se hiciero
 - ROS 2 Jazzy
 - colcon y rosdep
 - librealsense2
+- dynamixel sdk
 
-> TODO: agregar cualquier otra dependencia instalada manualmente.
+
 
 ### Compilación del workspace
 ```bash
@@ -135,26 +134,19 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ros2 topic pub --once /arm/forward/commands std_msgs/msg/Float64MultiArray "{data: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}"
 ```
 
-> TODO: indicar a qué articulación corresponde cada uno de los 6 valores y en qué unidades están (por ejemplo `[waist, shoulder, elbow, wrist_angle, gripper, ...]` en radianes).
-
 ## Aplicación: pick and place
 
 Después de armado el robot, y teniendo en cuenta que ya todas las funcionalidades del robot funcionaban, era momento de darle una aplicación al robot en algunas de las aplicaciones que hemos revisado, en este caso la aplicación que se realizó fue la de un pick and place, esta aplicación se hizo para simular una aplicación de logística, es decir que llevamos un paquete de una estación a otra de tal forma de que este paquete pueda ser llevado de una estación a otra para poder ser llevado a donde se necesite.
 
-> TODO: describir los pasos de la aplicación (por ejemplo: ir a la estación A, tomar el paquete, ir a la estación B, dejarlo), el comando o launch para ejecutarla y los resultados obtenidos (tasa de éxito, tiempo por ciclo).
 
-**Video:** TODO: una línea que diga qué se ve en el video.
+**Video:**
 
 https://github.com/user-attachments/assets/17473b80-76be-4ecd-9504-a801818de3cb
 
 ## Limitaciones y trabajo futuro
-- La Raspberry Pi 5 se alimenta con un step-down de 5 V / 3 A, por debajo de los 5 A recomendados; esto limita la corriente disponible en los puertos USB para la cámara y el LiDAR.
-- El orden de conexión de los dispositivos USB debe respetarse manualmente. Como mejora, se pueden fijar los nombres de los puertos con reglas udev (por ejemplo `/dev/icreate` y `/dev/pincher`).
-
-> TODO: agregar otras limitaciones encontradas y trabajo futuro.
+- Las limitaciones respecto a este trabajo de grado es que si bien se implementaron algunas funcionalidades, estas funcionalidades deben de ser mejoradas para lograr un mejor rendimiento del robot, por ejemplo para que el manipulador se mueva de una forma más suave, se debería hacer un controlador para suavizar la trayectoria. Por otro lado para la parte de la base móvil se debe de hacer un levantamiento de mapa para poder aplicar muchos de los algoritmos usados para navegar, puesto que hasta el momento ya se tiene un filtro de Kalman para la estimación de la odometría, pero se espera que en un futuro se pueda montar todo el stack de navegación.
+- Otra limitación es que el robot al moverse a grandes velocidades, tiende a mostrar un fenómeno común en muchos de los vehículos, y es el cabeceo a la hora de acelerar el vehículo, si bien este fenómeno es común, debería poderse mejorar con algunas consideraciones del diseño.
 
 ## Autores
-> TODO: integrantes, curso, universidad y semestre.
-
-## Licencia
-> TODO: definir la licencia del proyecto (por ejemplo MIT).
+Jeison Nicolas Diaz Arciniegas
+Trabajo de grado para recibir el título de Ingeniería Mecatrónica.
