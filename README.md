@@ -141,7 +141,9 @@ Después de armado el robot, y teniendo en cuenta que ya todas las funcionalidad
 
 **Video:**
 
-https://github.com/user-attachments/assets/17473b80-76be-4ecd-9504-a801818de3cb
+https://github.com/user-attachments/assets/476c53f1-3b40-4452-ac40-6d00784b1caa
+
+
 
 ## Limitaciones y trabajo futuro
 - Las limitaciones respecto a este trabajo de grado es que si bien se implementaron algunas funcionalidades, estas funcionalidades deben de ser mejoradas para lograr un mejor rendimiento del robot, por ejemplo para que el manipulador se mueva de una forma más suave, se debería hacer un controlador para suavizar la trayectoria. Por otro lado para la parte de la base móvil se debe de hacer un levantamiento de mapa para poder aplicar muchos de los algoritmos usados para navegar, puesto que hasta el momento ya se tiene un filtro de Kalman para la estimación de la odometría, pero se espera que en un futuro se pueda montar todo el stack de navegación.
