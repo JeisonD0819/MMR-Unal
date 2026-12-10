@@ -150,5 +150,5 @@ https://github.com/user-attachments/assets/476c53f1-3b40-4452-ac40-6d00784b1caa
 - Otra limitación es que el robot al moverse a grandes velocidades, tiende a mostrar un fenómeno común en muchos de los vehículos, y es el cabeceo a la hora de acelerar el vehículo, si bien este fenómeno es común, debería poderse mejorar con algunas consideraciones del diseño.
 
 ## Autores
-Jeison Nicolas Diaz Arciniegas
-Trabajo de grado para recibir el título de Ingeniería Mecatrónica.
+Jeison Nicolas Diaz Arciniegas. Trabajo de grado para recibir el título de Ingeniería Mecatrónica.<br>
+Pedro Fabian Cardenas Director de tesis<br>
