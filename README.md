@@ -141,7 +141,8 @@ Después de armado el robot, y teniendo en cuenta que ya todas las funcionalidad
 
 **Video:**
 
-https://github.com/user-attachments/assets/476c53f1-3b40-4452-ac40-6d00784b1caa
+
+https://github.com/user-attachments/assets/4a54a669-2be3-4512-b294-a8e846f0063b
 
 
 
