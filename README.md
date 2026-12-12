@@ -1,4 +1,4 @@
-# MMR-Unal
+# RMM-Unal
 Implementation of Mobile Manipulator Robot
 
 ![Foto o render del prototipo](fotos/MMR.jpeg)
